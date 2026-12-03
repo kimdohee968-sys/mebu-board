@@ -24,7 +24,7 @@ export default function Home() {
   const online = getConsultingCount();
 
   const notice =
-    "사이트로 가격 공지가 나가다보니, 수정이 뎌뎌요. 저보다 저렴한 곳 있으면 편하게 말씀해주세요.";
+    "사이트로 가격 공지가 나가다보니, 수정이 뎌뎌요. 저보다 저렴한 곳 있으면 편하게 말씀하세요.";
 
   return (
     <main className="min-h-screen bg-neutral-100 flex flex-col items-center p-4 text-gray-900">
