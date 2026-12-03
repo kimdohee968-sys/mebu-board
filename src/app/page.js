@@ -127,7 +127,7 @@ export default function Home() {
               {/* 가격 */}
               <div className="mt-3 space-y-1.5">
 
-                {item.prices.map((p, idx) => (
+              {(item.prices || []).map((p, idx) => (
 
                   <div
                     key={idx}
